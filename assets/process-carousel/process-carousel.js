@@ -37,13 +37,12 @@
   var PLAY = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg>';
 
   function cardHTML(p, i, count) {
-    var head = '<div class="mlp-head"><span class="mlp-pill">' + (p.gate ? 'Checkpoint' : 'Phase ' + p.n) +
-      '</span><span class="mlp-count">' + String(i + 1).padStart(2, '0') + ' / ' + String(count).padStart(2, '0') + '</span></div>';
+    var head = '<span class="mlp-kicker">' + (p.gate ? 'Checkpoint' : 'Phase ' + p.n) + '</span>';
     var text = '<div><h3 class="mlp-title">' + esc(p.title) + '</h3><p class="mlp-sub">' + esc(p.sub) + '</p></div>';
     var body = p.gate
-      ? '<div class="mlp-split"><div><strong>Go</strong>We move into design with a clear first version scope.</div>' +
-        '<div><strong>Pause</strong>You keep the research, the top problems and the scope.</div></div>'
-      : '<ul class="mlp-chips">' + p.items.map(function (it) { return '<li class="mlp-chip">' + CHECK + esc(it) + '</li>'; }).join('') + '</ul>';
+      ? '<div class="mlp-split"><div><strong>Go</strong>We move into design with a clear scope.</div>' +
+        '<div><strong>Pause</strong>You keep the research and the scope.</div></div>'
+      : '<ul class="mlp-list">' + p.items.map(function (it) { return '<li>' + CHECK + esc(it) + '</li>'; }).join('') + '</ul>';
     return '<div class="mlp-card' + (p.gate ? ' is-gate' : '') + '">' + head + text + body + '</div>';
   }
 
