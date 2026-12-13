@@ -80,3 +80,12 @@
     border-left: 0; border-top: 1px solid rgba(0, 0, 0, 0.06);
   }
 }
+
+/* Nav (desktop): centre the menu links in the bar. With space-between they
+   sat off-centre because the logo is wider than the "Let's talk" button. */
+.framer-x2kTx.framer-v-1ssdkxz .framer-his9s4 {
+  position: absolute !important;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+}
