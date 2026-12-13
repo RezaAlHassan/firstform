@@ -1,0 +1,323 @@
+{
+  "appear": {
+    "1ssdkxz": {
+      "default": {
+        "initial": {
+          "opacity": 0.001,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "x": 0,
+          "y": -20
+        },
+        "animate": {
+          "opacity": 1,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "transition": {
+            "damping": 52,
+            "delay": 0,
+            "mass": 1,
+            "stiffness": 320,
+            "type": "spring"
+          },
+          "x": 0,
+          "y": 0
+        }
+      },
+      "1n5mrnb": {
+        "initial": {
+          "opacity": 0.001,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "x": 0,
+          "y": -20
+        },
+        "animate": {
+          "opacity": 1,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "transition": {
+            "damping": 52,
+            "delay": 0,
+            "mass": 1,
+            "stiffness": 320,
+            "type": "spring"
+          },
+          "x": 0,
+          "y": 0
+        }
+      },
+      "13gswaf": {
+        "initial": {
+          "opacity": 0.001,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "x": 0,
+          "y": -20
+        },
+        "animate": {
+          "opacity": 1,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "transition": {
+            "damping": 52,
+            "delay": 0,
+            "mass": 1,
+            "stiffness": 320,
+            "type": "spring"
+          },
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "8s3umw": {
+      "default": {
+        "initial": {
+          "opacity": 0.001,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "x": 0,
+          "y": 0
+        },
+        "animate": {
+          "opacity": 1,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "transition": {
+            "damping": 52,
+            "delay": 0.1,
+            "mass": 1,
+            "stiffness": 340,
+            "type": "spring"
+          },
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "nuvieu": {
+      "default": {
+        "initial": {
+          "opacity": 0.001,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "x": 0,
+          "y": 0
+        },
+        "animate": {
+          "opacity": 1,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "transition": {
+            "damping": 53,
+            "delay": 0.25,
+            "mass": 1,
+            "stiffness": 340,
+            "type": "spring"
+          },
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "dyvwx9": {
+      "default": {
+        "initial": {
+          "opacity": 0.001,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "x": 0,
+          "y": 0
+        },
+        "animate": {
+          "opacity": 1,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "transition": {
+            "damping": 53,
+            "delay": 0.3,
+            "mass": 1,
+            "stiffness": 340,
+            "type": "spring"
+          },
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "tflasg": {
+      "default": {
+        "initial": {
+          "opacity": 0.001,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "x": 0,
+          "y": 0
+        },
+        "animate": {
+          "opacity": 1,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "transition": {
+            "damping": 52,
+            "delay": 0.1,
+            "mass": 1,
+            "stiffness": 340,
+            "type": "spring"
+          },
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "1ls1zz5": {
+      "default": {
+        "initial": {
+          "opacity": 0.001,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "x": 0,
+          "y": 0
+        },
+        "animate": {
+          "opacity": 1,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "transition": {
+            "damping": 53,
+            "delay": 0.25,
+            "mass": 1,
+            "stiffness": 340,
+            "type": "spring"
+          },
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "a95o79": {
+      "default": {
+        "initial": {
+          "opacity": 0.001,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 0.95,
+          "skewX": 0,
+          "skewY": 0,
+          "x": 0,
+          "y": 0
+        },
+        "animate": {
+          "opacity": 1,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "scale": 1,
+          "skewX": 0,
+          "skewY": 0,
+          "transition": {
+            "damping": 62,
+            "delay": 0.2,
+            "mass": 1,
+            "stiffness": 400,
+            "type": "spring"
+          },
+          "x": 0,
+          "y": 0
+        }
+      }
+    }
+  },
+  "breakpoints": [
+    {
+      "hash": "72rtr7",
+      "mediaQuery": "(min-width: 1200px)"
+    },
+    {
+      "hash": "2hxvnd",
+      "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "hash": "171tze2",
+      "mediaQuery": "(max-width: 809.98px)"
+    },
+    {
+      "hash": "t3w304",
+      "mediaQuery": "(min-width: 1200px)"
+    },
+    {
+      "hash": "1n5mrnb",
+      "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "hash": "13gswaf",
+      "mediaQuery": "(max-width: 809.98px)"
+    }
+  ]
+}
