@@ -1,0 +1,82 @@
+/* Local style fixes layered over the Framer export.
+   Re-link this file in index.html after any Framer re-export. */
+
+/* Process: "See our method" link was sized to its narrowest word, so the
+   text spilled ~40px to the right of centre. */
+[data-framer-name="Method link"] { width: max-content !important; }
+
+/* Pricing cards: cleaner layout. The card is a Framer code component with
+   inline styles, so overrides need !important. Tabs keep working. */
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) {
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+  border-radius: 20px !important;
+  padding: 40px 44px !important;
+  gap: 0 !important;
+}
+/* left column */
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:first-child {
+  gap: 12px !important;
+  padding-right: 44px;
+}
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:first-child > span:first-child {
+  background: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  font-size: 12px !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:first-child > span:nth-child(2) {
+  font-size: 22px !important;
+}
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:first-child > div {
+  margin: 2px 0 2px;
+}
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:first-child > span:nth-child(4) {
+  font-size: 15px !important;
+  max-width: 38ch;
+}
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:first-child > a {
+  margin-top: 8px;
+}
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:first-child > span:last-child:not(:nth-child(2)) {
+  margin-top: auto;
+  border-top: 0 !important;
+  padding-top: 20px !important;
+  font-size: 13px !important;
+}
+/* right column */
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:last-child {
+  gap: 11px !important;
+  padding-left: 44px;
+  border-left: 1px solid rgba(0, 0, 0, 0.06);
+}
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:last-child > span:first-child {
+  font-size: 12px !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(0, 0, 0, 0.5) !important;
+  margin-bottom: 4px;
+}
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:last-child > div {
+  font-size: 15px !important;
+  color: rgb(20, 20, 20) !important;
+  align-items: center;
+}
+[data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:last-child > div svg {
+  width: 14px !important;
+  height: 14px !important;
+  margin-top: 0 !important;
+}
+
+@media (max-width: 809.98px) {
+  [data-framer-name="Stage pricing"] > div > div:nth-child(3) {
+    flex-direction: column !important;
+    padding: 28px 22px !important;
+  }
+  [data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:first-child { padding-right: 0; padding-bottom: 24px; }
+  [data-framer-name="Stage pricing"] > div > div:nth-child(3) > div:last-child {
+    padding-left: 0; padding-top: 24px;
+    border-left: 0; border-top: 1px solid rgba(0, 0, 0, 0.06);
+  }
+}
