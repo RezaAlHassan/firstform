@@ -1,0 +1,68 @@
+/* Firstform homepage hero, minimal. One image per project around the headline.
+   Desktop only. Below 1200px the page keeps the hero carousel. */
+.hmn { display: none; }
+.hmn-on [data-framer-name="Hero Features"] { display: none !important; }
+
+@media (min-width: 1200px) {
+  .hmn-on [data-framer-name="Hero section"] {
+    --hmn-h: clamp(700px, 100vh, 940px);
+    --hmn-u: min((100vw - 500px) / 900, var(--hmn-h) / 900); /* one design pixel; 500px is the headline */
+    --hmn-spring: cubic-bezier(.2, .7, .2, 1);
+    height: var(--hmn-h) !important;
+    padding: 70px 0 0 !important;
+    justify-content: center !important;
+    overflow: visible !important;
+  }
+  .hmn-on [data-framer-name="Hero showcase"] { display: none !important; }
+
+  .hmn {
+    display: block; position: absolute; z-index: 2; inset: 0; overflow-x: clip; overflow-y: visible;
+    margin: 0; padding: 0; list-style: none; pointer-events: none;
+    font-family: Inter, "Inter Placeholder", system-ui, sans-serif; color: rgb(20, 20, 20);
+  }
+  .hmn *, .hmn *::before { box-sizing: border-box; }
+  .hmn-item { position: absolute; z-index: 1; will-change: transform; }
+
+  .hmn-card {
+    display: block; position: relative; width: calc(var(--w) * var(--hmn-u)); pointer-events: auto;
+    color: inherit; text-decoration: none; outline: 0;
+    opacity: 0; transform: translateY(20px);
+    transition: width .8s var(--hmn-spring), opacity .4s ease, transform .8s var(--hmn-spring);
+  }
+  .hmn.is-in .hmn-card { opacity: 1; transform: none; }
+  .hmn.is-entering .hmn-card { transition: opacity .8s var(--hmn-spring), transform .8s var(--hmn-spring); transition-delay: calc(var(--i) * 60ms); }
+
+  /* white card that appears behind the image on hover */
+  .hmn-card::before {
+    content: ""; position: absolute; z-index: -1; inset: -10px; border-radius: 22px; background: #fff; opacity: 0;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), 0 18px 40px rgba(0, 0, 0, 0.12); transition: opacity .25s ease;
+  }
+  .hmn-media { display: block; overflow: hidden; border-radius: 14px; }
+  .hmn-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .hmn-cap { display: block; margin-top: 10px; font-size: 13px; font-weight: 500; line-height: 18px; white-space: nowrap; }
+
+  .hmn-more { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .8s var(--hmn-spring), opacity .2s ease; }
+  .hmn-more > span { display: block; min-height: 0; overflow: hidden; }
+  .hmn-more > span > span { display: block; width: var(--hmn-open); }
+  .hmn-result { padding-top: 8px; font-family: "Inter Display", "Inter Display Placeholder", Inter, sans-serif; font-size: 22px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.2; }
+  .hmn-what { margin-top: 3px; padding-bottom: 4px; font-size: 14px; line-height: 20px; color: rgba(0, 0, 0, 0.6); }
+
+  /* opens about 10% larger, but never too narrow for the text or wide enough to reach the headline */
+  .hmn-card { --hmn-open: min(max(var(--w) * var(--hmn-u) * 1.1, 240px), 50vw - 310px); }
+  .hmn-item.is-open { z-index: 3; }
+  .hmn-item.is-open .hmn-card { width: var(--hmn-open); transform: translateX(calc(-1 * var(--peek, 0px))); }
+  .hmn-item.is-open .hmn-card::before { opacity: 1; }
+  .hmn-item.is-open .hmn-more { grid-template-rows: 1fr; opacity: 1; transition-delay: 0s, .12s; }
+  .hmn.has-open .hmn-item:not(.is-open) .hmn-card { opacity: .45; }
+  .hmn-card:focus-visible::before { box-shadow: 0 0 0 3px #ff5b14; }
+}
+@media (min-width: 1200px) {
+  @supports (transition-timing-function: linear(0, 1)) {
+    .hmn-on [data-framer-name="Hero section"] { --hmn-spring: linear(0, 0.188, 0.419, 0.592, 0.714, 0.800, 0.860, 0.902, 0.931, 0.952, 0.966, 0.976, 0.984, 0.988, 0.992, 0.994, 1); }
+  }
+}
+@media (min-width: 1200px) { .hmn { --hmn-edge: -40px; --hmn-peek: 60px; } }
+@media (min-width: 1600px) { .hmn { --hmn-edge: max(24px, 50% - 250px - 560 * var(--hmn-u)); --hmn-peek: 0px; } }
+@media (prefers-reduced-motion: reduce) {
+  .hmn-card, .hmn-card::before, .hmn-more { transition: none !important; }
+}
