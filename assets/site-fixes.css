@@ -89,3 +89,9 @@
   top: 50%;
   translate: -50% -50%;
 }
+
+/* Eve case study: it reuses the Zevian image frames, so size them to the Eve
+   images (matched by src) to avoid cropping. Other projects are unaffected. */
+.framer-Od1Lj .framer-1uib13g:has(img[src*="/assets/eve/"]) { height: auto !important; aspect-ratio: 1024 / 768; }
+.framer-Od1Lj .framer-1alwq3:has(img[src*="/assets/eve/"]) { height: auto !important; aspect-ratio: 1440 / 730; }
+.framer-Od1Lj .framer-2uahr1:has(img[src*="/assets/eve/"]) { height: auto !important; aspect-ratio: 1440 / 810; }
