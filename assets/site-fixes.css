@@ -95,3 +95,7 @@
 .framer-Od1Lj .framer-1uib13g:has(img[src*="/assets/eve/"]) { height: auto !important; aspect-ratio: 1024 / 768; }
 .framer-Od1Lj .framer-1alwq3:has(img[src*="/assets/eve/"]) { height: auto !important; aspect-ratio: 1440 / 730; }
 .framer-Od1Lj .framer-2uahr1:has(img[src*="/assets/eve/"]) { height: auto !important; aspect-ratio: 1440 / 810; }
+
+/* Eve and Jayga in the homepage logo strip, styled like the other logos */
+.logo-eve{filter:grayscale();opacity:.6;flex:none;width:80px;height:26px;position:relative}
+.logo-jayga{filter:grayscale();opacity:.6;flex:none;width:93px;height:36px;position:relative}
