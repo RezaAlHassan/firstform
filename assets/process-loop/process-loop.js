@@ -19,7 +19,7 @@
       items: ['Tests with 5 users', 'Revised design', 'Developer handoff', 'Pilot plan and deck slides'] }
   ];
   var GATE = { after: 1, title: 'Go or pause', text: 'We decide together if the idea is worth designing. If you pause, you keep the research and the scope.' };
-  var LOOP = { from: 4, to: 3, text: 'Repeat until it works' };
+  var LOOP = { from: 4, to: 3, text: 'Refine from feedback' };
   var NOTE = { title: 'Next release', text: 'When you\u2019re ready for the next workflow, we start again from research, with everything we already know about your users.' };
 
   var clamp = function (v, a, b) { return Math.min(b, Math.max(a, v)); };
